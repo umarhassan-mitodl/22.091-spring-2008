@@ -3,8 +3,6 @@ content_type: page
 description: This section provides the schedule of lecture topics along with lecture
   notes and slides for the course.
 draft: false
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection

@@ -37,7 +37,6 @@
     "website": "22-091-nuclear-reactor-safety-spring-2008"
   },
   "course_title": "Nuclear Reactor Safety",
-  "hide_download": true,
   "course_description": "Problems in nuclear engineering often involve applying knowledge from many disciplines simultaneously in achieving satisfactory solutions. The course will focus on understanding the complete nuclear reactor system including the balance of plant, support systems and resulting interdependencies affecting the overall safety of the plant and regulatory oversight. Both the Seabrook and Pilgrim nuclear plant simulators will be used as part of the educational experience to provide as realistic as possible understanding of nuclear power systems short of being at the reactor.\n",
   "department_numbers": [
     "22"
@@ -48,7 +47,6 @@
     "content": "e378e33e-b265-1fb8-e460-df06717029cf",
     "website": "22-091-nuclear-reactor-safety-spring-2008"
   },
-  "hide_download_original": null,
   "learning_resource_types": [
     "Lecture Notes",
     "Exams",
