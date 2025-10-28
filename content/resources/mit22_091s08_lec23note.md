@@ -5,8 +5,6 @@ description: Teaching notes for a lecture on new and long standing technical and
 file: /courses/22-091-nuclear-reactor-safety-spring-2008/070db7b82d4f73556804a1f32a61d91e_MIT22_091S08_lec23note.pdf
 file_size: 66910
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -6,8 +6,6 @@ description: 'Teaching notes for a lecture reviewing the course lectures and cou
 file: /courses/22-091-nuclear-reactor-safety-spring-2008/e139030c6e5fd3deccf7918a8d5c04e1_MIT22_091S08_lec01note.pdf
 file_size: 69269
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

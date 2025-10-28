@@ -3,8 +3,6 @@ content_type: page
 description: This section provides information on the required text for the course,
   a supplemental text for power conversion lectures, general readings, and the schedule
   of reading assignments.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection

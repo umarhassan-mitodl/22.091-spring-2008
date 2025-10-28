@@ -5,8 +5,6 @@ description: Teaching notes for a lecture on what nuclear operators do in normal
 file: /courses/22-091-nuclear-reactor-safety-spring-2008/c14df98097f436d6ed80fd99b6a879b9_MIT22_091S08_lec17note.pdf
 file_size: 61460
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
